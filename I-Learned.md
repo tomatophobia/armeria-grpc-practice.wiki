@@ -6,3 +6,4 @@
     - PR을 날려볼까 하다가 버전을 최신 버전으로 항시 유지할 수 없기에 어렵다고 판단하여 포기
 - PR
   - `implementation "com.linecorp.armeria:armeria-grpc:1.21.0"` 이게 빠져있음.
+  - [REST tutorial](https://armeria.dev/tutorials/grpc/blog/run-service#1-declare-an-empty-service) 에는 있는 logger 생성 코드가 없음
