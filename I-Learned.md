@@ -8,3 +8,4 @@
   - `implementation "com.linecorp.armeria:armeria-grpc:1.21.0"` 이게 빠져있음.
   - [REST tutorial](https://armeria.dev/tutorials/grpc/blog/run-service#1-declare-an-empty-service) 에는 있는 logger 생성 코드가 없음.
   - [write-client](https://armeria.dev/tutorials/grpc/blog/run-service#4-write-a-client) 3번 코드블록 blogService -> client 로 변경 필요.
+  - [create](https://armeria.dev/tutorials/grpc/blog/implement-create#1-implement-server-side) 1번 코드 블록에 logger 관련 import 빠져있음. 근데 솔직히 애매해서 이건 굳이...?
