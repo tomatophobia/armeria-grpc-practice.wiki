@@ -12,9 +12,7 @@
   - [Test Run](https://armeria.dev/tutorials/grpc/blog/implement-create#3-test-run) 3번 서버 로그 출력하는 코드가 빠져있음. BlogService.java에 다음 코드 추가 `logger.info("Created at {} - {}", updated.getId(), updated.getTitle());`
 
 - 내가 모르는 문법
-  ```          
-blogPosts = this.blogPosts.entrySet()
+  ```blogPosts = this.blogPosts.entrySet()
                                     .stream()
                                     .sorted(Collections.reverseOrder(Comparator.comparingInt(Entry::getKey)))
-                                    .map(Entry::getValue).collect(Collectors.toList());
-```
+                                    .map(Entry::getValue).collect(Collectors.toList());```
