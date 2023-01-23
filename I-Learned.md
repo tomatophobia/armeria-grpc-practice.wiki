@@ -11,6 +11,7 @@
   - [create](https://armeria.dev/tutorials/grpc/blog/implement-create#1-implement-server-side) 1번 코드 블록에 logger 관련 import 빠져있음. 근데 솔직히 애매해서 이건 굳이...?
   - [Test Run](https://armeria.dev/tutorials/grpc/blog/implement-create#3-test-run) 3번 서버 로그 출력하는 코드가 빠져있음. BlogService.java에 다음 코드 추가 `logger.info("Created at {} - {}", updated.getId(), updated.getTitle());`
   - [update](https://armeria.dev/tutorials/grpc/blog/implement-update#1-implement-server-side) 4번에 package가 빠져있음
+  - [delete](https://armeria.dev/tutorials/grpc/blog/implement-delete#1-implement-server-side) 1번에 throw 빠져야 하고 괄호도 하나 없음
 - 내가 모르는 문법
 ```java
 blogPosts = this.blogPosts.entrySet()
