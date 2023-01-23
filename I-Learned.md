@@ -2,7 +2,7 @@
   - 튜토리얼을 따라하는 도중 `./gradlew generateProto` 명령어가 실행이 완료되지 않음.
     - 좀 찾아보니까 해당 명령을 쓰기 위한 build.gradle 설정이 있음.
     - [google/protobuf-gradle-plugin readme에서 examples](https://github.com/google/protobuf-gradle-plugin/blob/master/examples/exampleProject/build.gradle)에 예시가 있는데 버전이 좀 옛날 버전임.
-    - 같은 예시로 [https://github.com/grpc/grpc-java] README에 훨씬 자세한 예시가 나와있고 버전도 최신 버전으로 쓰여있음.
+    - 같은 예시로 [grpc-java](https://github.com/grpc/grpc-java) README에 훨씬 자세한 예시가 나와있고 버전도 최신 버전으로 쓰여있음.
     - PR을 날려볼까 하다가 버전을 최신 버전으로 항시 유지할 수 없기에 어렵다고 판단하여 포기
 - PR
   - `implementation "com.linecorp.armeria:armeria-grpc:1.21.0"` 이게 빠져있음.
