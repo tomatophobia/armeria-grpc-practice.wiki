@@ -12,10 +12,12 @@
   - [Test Run](https://armeria.dev/tutorials/grpc/blog/implement-create#3-test-run) 3번 서버 로그 출력하는 코드가 빠져있음. BlogService.java에 다음 코드 추가 `logger.info("Created at {} - {}", updated.getId(), updated.getTitle());`
   - [update](https://armeria.dev/tutorials/grpc/blog/implement-update#1-implement-server-side) 4번에 package가 빠져있음
   - [delete](https://armeria.dev/tutorials/grpc/blog/implement-delete#1-implement-server-side) 1번에 throw 빠져야 하고 괄호도 하나 없음
-- 내가 모르는 문법
+- 공부하고 싶은 것
+  - 내가 모르는 문법
 ```java
 blogPosts = this.blogPosts.entrySet()
     .stream()
     .sorted(Collections.reverseOrder(Comparator.comparingInt(Entry::getKey)))
     .map(Entry::getValue).collect(Collectors.toList());
 ```
+  - useBlockingTaskExecutor => Blocking Task에 대해 어떤 동작을 하고 효과가 있는 걸까?
