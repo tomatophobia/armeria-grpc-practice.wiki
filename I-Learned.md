@@ -14,10 +14,10 @@
   - [delete](https://armeria.dev/tutorials/grpc/blog/implement-delete#1-implement-server-side) 1번에 throw 빠져야 하고 괄호도 하나 없음
 - 공부하고 싶은 것
   - 내가 모르는 문법
-```java
-blogPosts = this.blogPosts.entrySet()
-    .stream()
-    .sorted(Collections.reverseOrder(Comparator.comparingInt(Entry::getKey)))
-    .map(Entry::getValue).collect(Collectors.toList());
-```
+    ```java
+    blogPosts = this.blogPosts.entrySet()
+        .stream()
+        .sorted(Collections.reverseOrder(Comparator.comparingInt(Entry::getKey)))
+        .map(Entry::getValue).collect(Collectors.toList());
+    ```
   - useBlockingTaskExecutor => Blocking Task에 대해 어떤 동작을 하고 효과가 있는 걸까?
